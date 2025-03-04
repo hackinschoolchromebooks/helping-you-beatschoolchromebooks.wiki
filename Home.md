@@ -1,0 +1,1 @@
+Welcome to the helping-you-beatschoolchromebooks! I will teach you problems, how to solve them and how to add extensions on school wifi. Alot of the stuff will use bookmarklets but some schools ban javascript you can check this by entering chromepolicies
